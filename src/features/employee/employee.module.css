@@ -1,0 +1,73 @@
+
+
+
+.projectTitle {
+@apply text-2xl font-semibold mb-1;
+}
+.projectDesc {
+@apply mb-2;
+}
+.projectBtn {
+@apply inline-block bg-blue-900 text-white px-3 py-1 rounded-md text-sm no-underline;
+}
+.projectBtn:hover {
+@apply opacity-90;
+}
+
+
+/* Certifications */
+.certifiSection {
+@apply bg-sky-200 rounded-lg p-6 mb-6;
+}
+.certRow {
+@apply grid grid-cols-1 md:grid-cols-2 gap-4 items-center;
+}
+.certImage {
+@apply w-48 rounded-md;
+}
+.certText {
+@apply text-sm;
+}
+
+
+/* Education */
+.eduSection {
+@apply rounded-lg p-6 mb-6 bg-[url('/images/sharon-mccutcheon-unsplash.jpg')] bg-right bg-cover;
+}
+.eduItemTitle {
+@apply text-xl font-semibold;
+}
+
+
+/* Contact / Footer */
+.contactSection {
+@apply bg-gray-800 text-white rounded-lg p-8;
+}
+.contactList {
+@apply flex gap-4 justify-center;
+}
+.contactLink {
+@apply px-4 py-2;
+}
+
+
+/* Back to top button (toggle via className 'show') */
+.backToTop {
+@apply fixed bottom-5 right-5 bg-gray-300 p-3 rounded-full shadow-lg opacity-0 transition-opacity duration-200;
+}
+.backToTop.show {
+@apply opacity-100;
+}
+
+
+/* Simple reveal animation helper classes (used with GSAP too) */
+.reveal {
+opacity: 0; /* initial state for CSS fallback */
+}
+
+
+/* mobile adjustments */
+@media (max-width: 549px) {
+.headerTitle { @apply text-4xl }
+.projectImage { @apply w-full }
+}
